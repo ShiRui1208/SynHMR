@@ -40,6 +40,46 @@ We propose SynHMR, a single-frame LiDAR-based human mesh reconstruction framewor
 
 ## Environment
 
+### 1. Clone the project
+
+```bash
+git clone --recursive https://github.com/ShiRui1208/SynHMR.git
+cd SynHMR
+```
+
+### 2. Create environment
+
+We recommend using Python 3.7 and PyTorch 1.8.1 with CUDA 11.1. Please ensure that the CUDA Toolkit and a compatible C++ compiler are installed before compiling PointNet++.
+
+```bash
+conda create -n synhmr python=3.7 -y
+conda activate synhmr
+
+pip install torch==1.8.1+cu111 -f https://download.pytorch.org/whl/torch_stable.html
+
+pip install "git+https://github.com/erikwijmans/Pointnet2_PyTorch.git#egg=pointnet2_ops&subdirectory=pointnet2_ops_lib"
+
+pip install numpy==1.21.6
+pip install scipy==1.7.3
+pip install h5py==3.8.0
+pip install tqdm==4.67.1
+pip install opencv-python==4.12.0.88
+pip install yacs==0.1.8
+pip install plyfile==0.9
+pip install PyYAML==6.0.1
+pip install chumpy==0.70
+pip install wandb==0.18.7
+```
+
+### 3. Configure Wandb for logging (Optional)
+
+```bash
+pip install wandb
+wandb login
+```
+
+By default, SynHMR uses W&B in offline mode. To enable online logging, run `export WANDB_MODE=online` before training.
+
 
 ## Data
 
