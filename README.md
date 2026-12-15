@@ -39,9 +39,7 @@ We propose SynHMR, a single-frame LiDAR-based human mesh reconstruction framewor
 
 
 ## Environment
-
 ### 1. Clone the project
-
 ```bash
 git clone --recursive https://github.com/ShiRui1208/SynHMR.git
 cd SynHMR
