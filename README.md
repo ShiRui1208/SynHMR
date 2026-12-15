@@ -36,7 +36,7 @@ We propose SynHMR, a single-frame LiDAR-based human mesh reconstruction framewor
 
 ## SynHMR Framework
 
-![Paper](/framework.png)
+![Paper](assets/framework.png)
 
 ## 📣 News
 
