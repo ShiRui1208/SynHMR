@@ -73,10 +73,16 @@ wandb login
 ## Data
 
 
-## Test
-
-
 ## Train
+```text
+python train.py --threads 8 --gpu 0 --dataset lidarh26m
+```
+
+
+## Test
+```text
+python train.py --threads 8 --gpu 0 --dataset lidarh26m --ckpt_path output/<run_name>/model/best-train-loss.pth --eval --eval_bs 4
+```
 
 
 ## Acknowledgements
