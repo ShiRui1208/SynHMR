@@ -49,4 +49,13 @@ We propose SynHMR, a single-frame LiDAR-based human mesh reconstruction framewor
 ## Acknowledgement
 
 ## Citation
-
+```bibtex
+@inproceedings{shi2026synhmr,
+  title={{SynHMR}: Synergistic Joint-Mesh Modeling for {LiDAR}-based Human Mesh Reconstruction},
+  author={Shi, Rui and An, Xiaoqi and Zhao, Lin and Wang, Di and Gong, Chen and Zhang, Le},
+  booktitle={European Conference on Computer Vision},
+  pages={378--395},
+  year={2026},
+  publisher={Springer}
+}
+```
