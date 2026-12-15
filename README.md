@@ -55,8 +55,8 @@ We thank the following open source projects for helping us implement our idea.
 - [Pointcept](https://github.com/Pointcept/Pointcept)
 - [LiDARCap](https://github.com/jingyi-zhang/LiDARCap)
 - [LiDAR-HMR](https://github.com/soullessrobot/LiDAR-HMR)
-- [Poseur](https://github.com/aim-uofa/Poseur)
 - [MvP](https://github.com/sail-sg/mvp)
+- [Poseur](https://github.com/aim-uofa/Poseur)
 
 
 ## Citation
