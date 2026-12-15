@@ -35,18 +35,30 @@ We propose SynHMR, a single-frame LiDAR-based human mesh reconstruction framewor
 
 
 ## SynHMR Framework
-
 ![Paper](assets/framework.png)
+
 
 ## Environment
 
+
 ## Data
+
 
 ## Test
 
+
 ## Train
 
-## Acknowledgement
+
+## Acknowledgements
+We thank the following open-source projects for their valuable contributions to the implementation of SynHMR.
+
+- [Pointcept](https://github.com/Pointcept/Pointcept)
+- [LiDARCap](https://github.com/jingyi-zhang/LiDARCap)
+- [LiDAR-HMR](https://github.com/soullessrobot/LiDAR-HMR)
+- [Poseur](https://github.com/aim-uofa/Poseur)
+- [MvP](https://github.com/sail-sg/mvp)
+
 
 ## Citation
 ```bibtex
