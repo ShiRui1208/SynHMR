@@ -70,7 +70,7 @@ wandb login
 ```
 
 
-## Datas and Checkpoints
+## Data and Checkpoints
 We provide the preprocessed training and test sets in HDF5 format, along with the corresponding model checkpoints for LiDARHuman26M, SLOPER4D, and Human-M3.
 Download the `hdf5_file` and `checkpoints` folders from [Google Drive](https://drive.google.com/drive/folders/1BlaPk3h66cCNLbKtn5DTUJw4hL2Ir228?usp=sharing) and place them in the root directory of SynHMR.
 
