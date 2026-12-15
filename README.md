@@ -46,7 +46,7 @@ cd SynHMR
 ```
 
 ### 2. Create environment
-```bash
+```text
 conda create -n synhmr python=3.7 -y
 conda activate synhmr
 pip install torch==1.8.1+cu111 -f https://download.pytorch.org/whl/torch_stable.html
