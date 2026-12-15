@@ -20,6 +20,10 @@
     <div>
         <sup>4</sup>School of Information and Communication Engineering, University of Electronic Science and Technology of China
     </div>
+    <div>
+        <a href="https://arxiv.org/pdf/2612.20893" target="_blank"><img src="https://img.shields.io/badge/arXiv-PDF-b31b1b.svg" alt="arXiv PDF"></a>
+        <a href="./LICENSE" target="_blank"><img src="https://img.shields.io/badge/License-Apache--2.0-lightgrey.svg" alt="License Apache-2.0"></a>
+    </div>
 </div>
 
 <br>
